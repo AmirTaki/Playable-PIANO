@@ -111,3 +111,12 @@ header input {
     box-shadow: inset -5px 5px 20px rgba(0, 0, 0, .2);
     background: linear-gradient(to bottom, #fff 0%, #eee 100%);
 }
+
+.piano-keys .key span {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    color: #A2A2A2;
+    font-size: 1.13rem;
+    text-align: center;
+}
