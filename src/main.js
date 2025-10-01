@@ -41,3 +41,5 @@ const showHideKeys = () => {
 const pressedKey = (e) => {
     if(allKeys.includes(e.key)) playTune(e.key)
 }
+
+keyCheckBox.addEventListener("click", showHideKeys)
