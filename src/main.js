@@ -13,4 +13,10 @@ const playTune = (key) => {
     audio.play();
 
     const clickedkey = document.querySelector(`[data-key="${key}]`);
+
+    clickedkey.classList.add('active')
+    
+    setTimeout(() => {
+        clickedkey.classList.remove('active')
+    }, 150)
 }
