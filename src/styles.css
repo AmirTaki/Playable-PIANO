@@ -80,3 +80,10 @@ header input {
     list-style: none;
     margin-top: 40px;
 }
+
+.piano-keys .key {
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    text-transform: uppercase;
+}
