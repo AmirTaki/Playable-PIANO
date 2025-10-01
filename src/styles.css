@@ -26,3 +26,14 @@ body {
     align-items: center;
     justify-content: space-between;
 }
+
+header .column {
+    display: flex;
+    align-items: center;
+}
+
+header span{
+    font-weight: 500;
+    margin-right: 15px;
+    font-size: 1.19rem;
+}
