@@ -129,3 +129,9 @@ header input {
     bottom: 13px;
     color: #888888;
 }
+
+@media screen and (max-width : 815px) {
+    .wrapper {
+        padding: 25px;
+    }
+}
