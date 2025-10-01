@@ -37,3 +37,7 @@ const handleVolume = (e) => {
 const showHideKeys = () => {
     pianoKeys.forEach(key => key.classList.toggle('hide'))
 }
+
+const pressedKey = (e) => {
+    if(allKeys.includes(e.key)) playTune(e.key)
+}
