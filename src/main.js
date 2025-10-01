@@ -20,3 +20,7 @@ const playTune = (key) => {
         clickedkey.classList.remove('active')
     }, 150)
 }
+
+pianoKeys.forEach(key => {
+    allKeys.push(key.dataset.key)
+})
