@@ -152,4 +152,10 @@ header input {
     .piano-keys .key:where(:nth-child(9), :nth-child(10)){
         display: none;
     }
+
+    .piano-keys .black{
+        height: 100px;
+        width: 40px;
+        margin: 0 -20px 0 -20px;
+    }
 }
