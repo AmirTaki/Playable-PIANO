@@ -11,4 +11,6 @@ const playTune = (key) => {
     audio.src  = `./src/music/${key}.wav`;
 
     audio.play();
+
+    const clickedkey = document.querySelector(`[data-key="${key}]`);
 }
