@@ -37,3 +37,8 @@ header span{
     margin-right: 15px;
     font-size: 1.19rem;
 }
+
+header input {
+    outline: none;
+    border-radius: 30px;
+}
