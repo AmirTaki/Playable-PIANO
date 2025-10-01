@@ -4,4 +4,9 @@ const keyCheckBox = document.querySelectorAll(".keys-checkbox input")
 
 const allKeys = [];
 
-audio = new Audio ('./src/music/a.;wav')
+audio = new Audio ('./src/music/a.wav')
+
+
+const playTune = (key) => {
+
+}
