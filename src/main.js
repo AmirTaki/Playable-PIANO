@@ -12,7 +12,7 @@ const playTune = (key) => {
 
     audio.play();
 
-    const clickedkey = document.querySelector(`[data-key="${key}]`);
+    const clickedkey = document.querySelector(`[data-key="${key}"]`);
 
     clickedkey.classList.add('active')
     
