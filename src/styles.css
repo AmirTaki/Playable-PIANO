@@ -96,3 +96,11 @@ header input {
     border-radius: 0  0 5px 5px;
     background: linear-gradient(#333, #000);
 }
+
+.piano-keys .white {
+    height: 230px;
+    width: 70px;
+    border-radius: 8px;
+    border: 1px solid #000;
+    background: linear-gradient(#fff 96%, #eee 4%);
+}
