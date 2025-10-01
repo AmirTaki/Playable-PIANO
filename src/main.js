@@ -27,3 +27,13 @@ pianoKeys.forEach(key => {
 
     key.addEventListener("click", () => playTune(key.dataset.key))
 })
+
+
+const handleVolume = (e) => {
+    audio.volume = e.target.value;
+} 
+
+
+const showHideKeys = () => {
+    pianoKeys.forEach(key => key.classList.toggle('hide'))
+}
