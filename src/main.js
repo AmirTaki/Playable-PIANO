@@ -8,5 +8,7 @@ audio = new Audio ('./src/music/a.wav')
 
 
 const playTune = (key) => {
+    audio.src  = `./src/music/${key}.wav`;
 
+    audio.play();
 }
